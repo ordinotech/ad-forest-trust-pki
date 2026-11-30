@@ -1,6 +1,7 @@
 # Interconnexion de forêts Active Directory et PKI d'entreprise sous Windows Server 2019
 
 Ce laboratoire est la suite logique du [déploiement d'une infrastructure Active Directory et d'un serveur de fichiers](https://github.com/ordinotech/windows-server-ad-file-server). Il reprend son domaine `contosoGL.com`, son contrôleur de domaine et son serveur de fichiers `SRV-FS01`.
+
 Laboratoire de mise en place d'une relation d'approbation de forêt bidirectionnelle entre deux domaines Active Directory indépendants (`contosoGL.com` et `fabrikam.com`), avec authentification sélective, imbrication de groupes de type AGUDLP pour l'accès à un partage de fichiers, puis déploiement d'une autorité de certification d'entreprise (AD CS) avec inscription automatique des certificats par GPO, inscription manuelle par le web et authentification IIS par certificat client.
 
 ![Bannière](images/001-banniere.png)
